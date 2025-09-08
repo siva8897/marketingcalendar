@@ -10,6 +10,8 @@ public class TC_002AlertsDetails extends BaseDetails {
 
 	@Test
 	public void AlertHandeling() {
+		
+		//testing calendar
 
 		aDetails = new AlertsDetails(driver);
 
